@@ -1,0 +1,14 @@
+# Output videos
+output_videos/
+output_videos_2b/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# OS
+.DS_Store
